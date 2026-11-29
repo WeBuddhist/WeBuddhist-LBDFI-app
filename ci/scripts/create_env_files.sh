@@ -94,7 +94,8 @@ fi
   echo "POSTHOG_HOST=${POSTHOG_HOST:-https://us.i.posthog.com}"
   # Clarity project id is a public identifier, not a secret. Sessions carry an
   # `environment` tag, so one project serves every server.
-  echo "CLARITY_PROJECT_ID=${CLARITY_PROJECT_ID-yn5na4zbuc}"
+  # LBDFI's own Clarity project ("LBDFI App"), not WeBuddhist's.
+  echo "CLARITY_PROJECT_ID=${CLARITY_PROJECT_ID-zl7c3bmpv9}"
   echo "CLARITY_ENABLED=$(secret CLARITY_ENABLED)"
   # Venue search; it is hidden while the key is empty.
   echo "LOCATIONIQ_TOKEN=${LOCATIONIQ_TOKEN:-}"
