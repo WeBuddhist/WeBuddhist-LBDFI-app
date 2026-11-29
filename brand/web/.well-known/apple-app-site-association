@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": [
+          "R523566J54.com.webuddhist.lbdfi"
+        ],
+        "components": [
+          { "/": "/open" },
+          { "/": "/open/*" }
+        ]
+      }
+    ]
+  }
+}

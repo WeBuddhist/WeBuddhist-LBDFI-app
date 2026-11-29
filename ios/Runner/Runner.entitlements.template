@@ -13,7 +13,7 @@
 		<string>webcredentials:${AUTH0_DOMAIN}</string>
 		<string>applinks:${AIRBRIDGE_APP_NAME}.airbridge.io</string>
 		<string>applinks:${AIRBRIDGE_APP_NAME}.abr.ge</string>
-		<string>applinks:webuddhist.com</string>
+		<string>applinks:www.lbdfi.org</string>
 	</array>
 </dict>
 </plist>

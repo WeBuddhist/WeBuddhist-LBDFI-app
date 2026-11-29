@@ -1,7 +1,9 @@
+import 'package:flutter_pecha/brand/brand.dart';
+
 class DeepLinkUrlBuilder {
   DeepLinkUrlBuilder._();
 
-  static const String _host = 'webuddhist.com';
+  static const String _host = Brand.linkHost;
 
   static Uri homeLink() {
     return Uri(scheme: 'https', host: _host, pathSegments: ['open']);

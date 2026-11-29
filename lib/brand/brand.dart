@@ -56,6 +56,20 @@ class Brand {
   /// and does not get it.
   static const String applicationId = 'lbdfi';
 
+  /// Host of the links the app shares (`https://<host>/open/...`). It serves
+  /// the App Links / Universal Links files and the `/open` store page
+  /// (`brand/web/`). www, because lbdfi.org redirects there and the phones
+  /// refuse a redirect when they fetch those files.
+  static const String linkHost = 'www.lbdfi.org';
+
+  /// Hosts whose `/open/...` links open in the app when tapped inside it:
+  /// LBDFI's own, and WeBuddhist's, which older posts in shared groups use.
+  static const Set<String> appLinkHosts = {linkHost, 'webuddhist.com'};
+
+  /// LBDFI's Play listing, for the update prompt.
+  static const String playStoreUrl =
+      'https://play.google.com/store/apps/details?id=com.webuddhist.lbdfi';
+
   /// Keys that keep the word "WeBuddhist". None: LBDFI asked for the name
   /// to appear only in the About page's "Powered by" line.
   static const Set<String> platformKeys = {};
