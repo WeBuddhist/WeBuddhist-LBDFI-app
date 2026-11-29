@@ -12,7 +12,7 @@ void main() {
 
       expect(
         uri.toString(),
-        'https://webuddhist.com/open/group-accumulator/acc-123?group=grp-456',
+        'https://www.lbdfi.org/open/group-accumulator/acc-123?group=grp-456',
       );
     });
 
@@ -30,7 +30,7 @@ void main() {
     test('builds poem link with poem id', () {
       final uri = DeepLinkUrlBuilder.poemLink(poemId: 'poem-42');
 
-      expect(uri.toString(), 'https://webuddhist.com/open/poem/poem-42');
+      expect(uri.toString(), 'https://www.lbdfi.org/open/poem/poem-42');
     });
 
     test('is recognized as a first-party app link', () {

@@ -1,4 +1,5 @@
 import 'package:flutter/widgets.dart';
+import 'package:flutter_pecha/brand/brand.dart';
 import 'package:flutter_pecha/core/analytics/entry_analytics.dart';
 import 'package:flutter_pecha/core/config/router/app_routes.dart';
 import 'package:flutter_pecha/core/utils/app_logger.dart';
@@ -111,7 +112,7 @@ class DeepLinkRouter {
   static bool isFirstPartyAppLink(Uri uri) {
     final scheme = uri.scheme.toLowerCase();
     return (scheme == 'https' || scheme == 'http') &&
-        uri.host.toLowerCase() == 'webuddhist.com' &&
+        Brand.appLinkHosts.contains(uri.host.toLowerCase()) &&
         (uri.path == '/open' || uri.path.startsWith('/open/'));
   }
 

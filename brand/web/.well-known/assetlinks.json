@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.webuddhist.lbdfi",
+      "sha256_cert_fingerprints": [
+        "65:9F:1E:B0:88:66:22:82:A4:CC:F7:36:74:A5:2A:46:35:19:AF:6A:C3:89:6C:5B:A0:8E:E3:2F:BE:29:23:B6",
+        "D7:AD:6C:84:D0:19:E1:76:3D:58:77:8C:22:6F:4D:14:F9:97:2E:38:7E:43:C2:00:13:79:90:46:4C:BE:78:D5"
+      ]
+    }
+  }
+]

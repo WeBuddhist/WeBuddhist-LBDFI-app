@@ -28,7 +28,7 @@ void main() {
 
       expect(content.id, 'event:ev1');
       expect(content.title, 'Puja');
-      expect(content.link.toString(), 'https://webuddhist.com/open/events/ev1');
+      expect(content.link.toString(), 'https://www.lbdfi.org/open/events/ev1');
     });
 
     test('series practice links to the series', () {
@@ -40,7 +40,7 @@ void main() {
       );
 
       expect(content?.title, 'Ngondro');
-      expect(content?.link.toString(), 'https://webuddhist.com/open/series/s1');
+      expect(content?.link.toString(), 'https://www.lbdfi.org/open/series/s1');
     });
 
     test('accumulator practice prefers the practice group id', () {
@@ -54,7 +54,7 @@ void main() {
 
       expect(
         content?.link.toString(),
-        'https://webuddhist.com/open/group-accumulator/acc1?group=g-practice',
+        'https://www.lbdfi.org/open/group-accumulator/acc1?group=g-practice',
       );
     });
 
@@ -68,7 +68,7 @@ void main() {
 
       expect(
         content?.link.toString(),
-        'https://webuddhist.com/open/group-accumulator/acc1?group=g-acc',
+        'https://www.lbdfi.org/open/group-accumulator/acc1?group=g-acc',
       );
     });
 
@@ -84,7 +84,7 @@ void main() {
       expect(content?.title, 'Daily chants');
       expect(
         content?.link.toString(),
-        'https://webuddhist.com/open/group/g-col/recitation-collections/col1',
+        'https://www.lbdfi.org/open/group/g-col/recitation-collections/col1',
       );
     });
 
@@ -101,7 +101,7 @@ void main() {
         ),
       );
 
-      expect(content?.link.toString(), 'https://webuddhist.com/open/plan/p1');
+      expect(content?.link.toString(), 'https://www.lbdfi.org/open/plan/p1');
     });
 
     test('practice without its typed body is skipped', () {
@@ -119,7 +119,7 @@ void main() {
       );
 
       expect(content.id, 'chant:t1');
-      expect(content.link.toString(), 'https://webuddhist.com/open/reader/t1');
+      expect(content.link.toString(), 'https://www.lbdfi.org/open/reader/t1');
     });
   });
 }

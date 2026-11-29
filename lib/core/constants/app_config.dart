@@ -1,3 +1,5 @@
+import 'package:flutter_pecha/brand/brand.dart';
+
 class AppConfig {
   AppConfig._();
 
@@ -11,8 +13,7 @@ class AppConfig {
   // Direct store URLs (kept for reference, use airbridgeTrackingLink for sharing)
   static const String appStoreUrl =
       'https://apps.apple.com/app/webuddhist/id6745810914';
-  static const String playStoreUrl =
-      'https://play.google.com/store/apps/details?id=org.pecha.app';
+  static const String playStoreUrl = Brand.playStoreUrl;
 
   // Font configuration
   static const String englishSystemFont = 'Inter';

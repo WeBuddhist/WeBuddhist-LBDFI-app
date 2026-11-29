@@ -56,7 +56,7 @@
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data
                     android:scheme="https"
-                    android:host="webuddhist.com"
+                    android:host="www.lbdfi.org"
                     android:pathPrefix="/open" />
             </intent-filter>
             <!-- Airbridge: custom URI scheme deep links. -->
